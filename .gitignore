@@ -5,8 +5,46 @@ Thumbs.db
 # Arquivos locais do harness
 .claude/settings.local.json
 .antigravity/
+.hermes/
 *.local
 
 # Logs e temporários
 *.log
 .tmp/
+*.tmp
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# Variáveis de ambiente
+.env
+.env.*
+!.env.example
+
+# Credenciais e chaves privadas
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.json
+auth.json
+proxy.yaml
+
+# Configurações locais de IDE
+.vscode/
+.idea/
+
+# Arquivos de distribuição
+build/
+dist/
+*.egg-info/
